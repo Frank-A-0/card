@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+
+    *{
+        box-sizing: border-box;
+
+    }
+    .container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        background-color: rgb(255, 140, 0);
+    }
+    .card{
+        border: 1px solid white;
+        min-height: 390px;
+        border-radius: 50px;
+        max-width: 250px;
+        padding:2px;
+        
+        &:hover{
+            box-shadow: 0px 0px 20px teal;
+        }
+        
+
+        #inner-card{
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;  
+            padding: 25px;    
+            font-weight: bold;
+            
+            p{
+                margin-top: 10px;
+                margin-bottom: 7px;
+            }
+            strong{
+                font-size: 1.2em;
+            }
+
+            
+
+
+        }
+    }
+    a{
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        font-size: 1.1em;
+
+        &:hover{
+            font-size: 1.2em;
+            color: blue;
+            text-shadow: 0px 0px 30px;
+        }
+    }
+
+    img{
+        margin-bottom: 10px;
+        border-radius: 5px;
+    }
+    .tag{
+        display: flex;
+        text-align: center;
+         height: 20px;
+
+        small{
+        margin-left: 10px;
+
+        }
+    }
+</style>
+<body>
+    
+    <div class="container">
+        <img src="images1/favicon.jpg" alt=""
+        height="50px"
+        width="50px"
+        >
+        <div class="card" id="outer-card">
+            
+            <div class="card" id="inner-card">
+                <strong>"the perfect slave thinks he's free."</strong>
+                <p>AI does the known, Your job is the unknown.</p>
+                <div class="tag">
+                    <img src="images1/favicon.jpg" alt=""
+                    height="20px"
+                    width="20px">
+                    <small>Shreyul Kankariya</small>
+                </div>
+                
+            </div>
+        </div>
+        <p><a href="mailto:frankokanga578@gmail.com">frankamsala8@gmail.com</a></p>
+    </div>
+</body>
+</html>
